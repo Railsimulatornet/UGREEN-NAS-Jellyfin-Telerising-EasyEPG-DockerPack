@@ -27,7 +27,7 @@ on:
       - '.github/scripts/test-image-security.py'
       - '.github/security/requirements.txt'
   schedule:
-    - cron: '31 5 * * *'
+    - cron: '31 5 * * 6'
   workflow_dispatch:
 
 permissions:
