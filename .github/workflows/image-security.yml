@@ -10,7 +10,6 @@ on:
       - '**/compose.yml'
       - '**/compose.*.yaml'
       - '**/compose.*.yml'
-      - '.github/workflows/image-security.yml'
       - '.github/scripts/image-security.py'
       - '.github/scripts/test-image-security.py'
       - '.github/security/requirements.txt'
